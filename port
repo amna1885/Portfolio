@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aamna M. | GHL & ClickUp Systems Expert</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Hero */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        header .tagline {
+            font-size: 1.4em;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        header p {
+            font-size: 1.1em;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1em;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        /* Expertise Section */
+        .expertise {
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2em;
+            color: #7f8c8d;
+            margin-bottom: 60px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .expertise-card {
+            background: #f8f9fa;
+            padding: 40px 30px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .expertise-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-color: #667eea;
+        }
+
+        .expertise-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .expertise-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+
+        .expertise-card p {
+            color: #7f8c8d;
+            line-height: 1.8;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 20px;
+            background: #f8f9fa;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+        }
+
+        .service-card h3 {
+            font-size: 1.6em;
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+
+        .service-card ul {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .service-card ul li {
+            padding: 10px 0;
+            padding-left: 25px;
+            position: relative;
+            color: #555;
+        }
+
+        .service-card ul li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        /* Case Studies Section */
+        .case-studies {
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .case-study {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 50px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .case-study-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .case-study-title {
+            font-size: 1.8em;
+            color: #2c3e50;
+        }
+
+        .case-study-tag {
+            background: #667eea;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+
+        .case-study-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .case-study-details h4 {
+            color: #667eea;
+            margin-bottom: 15px;
+            margin-top: 25px;
+            font-size: 1.3em;
+        }
+
+        .case-study-details p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .case-study-details ul {
+            list-style: none;
+            margin: 15px 0;
+        }
+
+        .case-study-details ul li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+            color: #555;
+        }
+
+        .case-study-details ul li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .case-study-image {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            margin: 20px 0;
+        }
+
+        .case-study-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            display: block;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .result-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .result-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+
+        .result-label {
+            font-size: 0.9em;
+            color: #7f8c8d;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 1.2em;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .cta-button-secondary {
+            display: inline-block;
+            background: transparent;
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1em;
+            border: 2px solid white;
+            transition: all 0.3s;
+        }
+
+        .cta-button-secondary:hover {
+            background: white;
+            color: #667eea;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            header .tagline {
+                font-size: 1.2em;
+            }
+
+            .section-title {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Aamna M.</h1>
+            <p class="tagline">GHL & ClickUp Systems Expert | Operations Manager</p>
+            <p>I build custom automation systems that free up founders' time. Specializing in GoHighLevel workflows, ClickUp operations, and seamless integrations that eliminate manual work.</p>
+            <a href="https://www.upwork.com" class="cta-button" target="_blank">Hire Me on Upwork →</a>
+        </div>
+    </header>
+
+    <section class="expertise">
+        <div class="container">
+            <h2 class="section-title">What I Do Best</h2>
+            <p class="section-subtitle">I transform chaotic operations into streamlined systems that run on autopilot</p>
+            
+            <div class="expertise-grid">
+                <div class="expertise-card">
+                    <div class="expertise-icon">⚡</div>
+                    <h3>GoHighLevel Expert</h3>
+                    <p>Custom workflows, funnels, automations, and pipeline management that convert leads into customers automatically.</p>
+                </div>
+                
+                <div class="expertise-card">
+                    <div class="expertise-icon">🎯</div>
+                    <h3>ClickUp Operations</h3>
+                    <p>Complete operational systems that give founders clarity, control, and time back in their day.</p>
+                </div>
+                
+                <div class="expertise-card">
+                    <div class="expertise-icon">🔗</div>
+                    <h3>Systems Integration</h3>
+                    <p>Connecting your tools seamlessly so data flows automatically between platforms without manual work.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <p class="section-subtitle">End-to-end automation and operations management</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>GoHighLevel Setup</h3>
+                    <ul>
+                        <li>Custom workflow automation</li>
+                        <li>Email & SMS sequences</li>
+                        <li>Sales funnel creation</li>
+                        <li>Pipeline management</li>
+                        <li>Client onboarding automation</li>
+                        <li>Automated follow-ups & responses</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <h3>ClickUp Implementation</h3>
+                    <ul>
+                        <li>Complete workspace setup</li>
+                        <li>Custom workflow design</li>
+                        <li>Team collaboration systems</li>
+                        <li>Project tracking & reporting</li>
+                        <li>Task automation</li>
+                        <li>Documentation & SOPs</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Systems Integration</h3>
+                    <ul>
+                        <li>Multi-platform automation</li>
+                        <li>API integrations</li>
+                        <li>Zapier & Make workflows</li>
+                        <li>CRM synchronization</li>
+                        <li>Data migration</li>
+                        <li>Custom solutions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="case-studies">
+        <div class="container">
+            <h2 class="section-title">Portfolio Showcase</h2>
+            <p class="section-subtitle">Real-world systems built for growing businesses</p>
+
+            <!-- Case Study 1: GHL Real Estate Pipeline -->
+            <div class="case-study">
+                <div class="case-study-header">
+                    <h3 class="case-study-title">Real Estate Fund Manager - Pipeline & Analytics</h3>
+                    <span class="case-study-tag">GoHighLevel</span>
+                </div>
+                
+                <div class="case-study-content">
+                    <div class="case-study-details">
+                        <h4>The Challenge</h4>
+                        <p>A real estate equity firm was struggling with manual lead tracking, inconsistent follow-ups, and zero visibility into their sales pipeline performance. They needed a centralized system to manage opportunities and track key metrics in real-time.</p>
+                        
+                        <h4>The Solution</h4>
+                        <p>Built a comprehensive GoHighLevel dashboard and pipeline system featuring:</p>
+                        <ul>
+                            <li>Custom opportunity tracking with real-time status updates</li>
+                            <li>Automated pipeline value calculations and trending analytics</li>
+                            <li>Lead source reporting with detailed conversion tracking</li>
+                            <li>Email delivery monitoring showing 1.64K emails delivered</li>
+                            <li>Opportunity count metrics showing clear growth trends over time</li>
+                            <li>Visual dashboards for quick decision-making</li>
+                        </ul>
+                        
+                        <h4>The Results</h4>
+                        <div class="results-grid">
+                            <div class="result-item">
+                                <div class="result-number">$88.95</div>
+                                <div class="result-label">Avg Deal Value</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">8</div>
+                                <div class="result-label">Active Opportunities</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">1.64K</div>
+                                <div class="result-label">Emails Delivered</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">100%</div>
+                                <div class="result-label">Pipeline Visibility</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-study-image">
+                    <img src="/mnt/user-data/uploads/Screenshot_2026-01-12_203514.png" alt="GoHighLevel Dashboard showing opportunity tracking, pipeline metrics, and email analytics">
+                </div>
+            </div>
+
+            <!-- Case Study 2: ClickUp Investor Management -->
+            <div class="case-study">
+                <div class="case-study-header">
+                    <h3 class="case-study-title">Real Estate Fund - Investor & Deal Tracking System</h3>
+                    <span class="case-study-tag">ClickUp + Data Visualization</span>
+                </div>
+                
+                <div class="case-study-content">
+                    <div class="case-study-details">
+                        <h4>The Challenge</h4>
+                        <p>Managing 46 investors across multiple real estate deals with complex fund distributions, investment tracking, and monthly reporting was overwhelming. The client needed a centralized system to track investments, distributions, and investor activity in real-time.</p>
+                        
+                        <h4>The Solution</h4>
+                        <p>Created a sophisticated ClickUp workspace with custom dashboards including:</p>
+                        <ul>
+                            <li>Investor vs Total Invested tracking showing $2.2M+ in managed capital</li>
+                            <li>Fund breakdown dashboard with percentage allocations across multiple properties</li>
+                            <li>Deals per investor visualization for portfolio management</li>
+                            <li>Monthly investor activity tracking with trend analysis</li>
+                            <li>October distribution tracking across multiple funds (Rise 40 Fossil Creek, Rice Blue Ridge, Momentum, Mobile Home Fund, Health Wealth 1A)</li>
+                            <li>Automated reporting and investor leaderboard functionality</li>
+                        </ul>
+                        
+                        <h4>The Results</h4>
+                        <div class="results-grid">
+                            <div class="result-item">
+                                <div class="result-number">$2.2M+</div>
+                                <div class="result-label">Capital Managed</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">46</div>
+                                <div class="result-label">Active Investors</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">90%</div>
+                                <div class="result-label">Time Saved on Reporting</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">Real-time</div>
+                                <div class="result-label">Portfolio Tracking</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-study-image">
+                    <img src="/mnt/user-data/uploads/Screenshot_2026-01-19_013651.png" alt="ClickUp Deals Dashboard with investor tracking, fund breakdown, and distribution analytics">
+                </div>
+                
+                <div class="case-study-image">
+                    <img src="/mnt/user-data/uploads/Screenshot_2026-01-22_160827.png" alt="ClickUp Investor Leaderboard showing invested amounts, projected returns, and distribution percentages">
+                </div>
+            </div>
+
+            <!-- Case Study 3: ClickUp Knowledge Base -->
+            <div class="case-study">
+                <div class="case-study-header">
+                    <h3 class="case-study-title">Operations Knowledge Base & SOP Management</h3>
+                    <span class="case-study-tag">ClickUp Organization</span>
+                </div>
+                
+                <div class="case-study-content">
+                    <div class="case-study-details">
+                        <h4>The Challenge</h4>
+                        <p>Company knowledge was scattered across emails, documents, and team members' heads. New team members struggled to onboard, and critical processes weren't documented, leading to inconsistent execution and knowledge loss.</p>
+                        
+                        <h4>The Solution</h4>
+                        <p>Built a centralized ClickUp knowledge base system featuring:</p>
+                        <ul>
+                            <li>Department-organized structure (Admin, Marketing, etc.)</li>
+                            <li>Comprehensive SOPs and active department documentation</li>
+                            <li>Resource repositories including ChatGPT Prompts, Important Tools, Reading Materials</li>
+                            <li>Strategic documentation (Avestor Management, Company Templates, Travel Itinerary)</li>
+                            <li>Linked documentation system with easy cross-referencing</li>
+                            <li>Status tracking showing all resources finalized and active</li>
+                            <li>Campaign strategies for Email & SMS, LinkedIn content creation</li>
+                            <li>Brand asset management and KPI tracking</li>
+                        </ul>
+                        
+                        <h4>The Results</h4>
+                        <div class="results-grid">
+                            <div class="result-item">
+                                <div class="result-number">100%</div>
+                                <div class="result-label">Documentation Complete</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">75%</div>
+                                <div class="result-label">Faster Onboarding</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">Zero</div>
+                                <div class="result-label">Knowledge Loss</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">24/7</div>
+                                <div class="result-label">Access to Info</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-study-image">
+                    <img src="/mnt/user-data/uploads/Screenshot_2026-01-22_160223.png" alt="ClickUp Knowledge Base showing organized SOPs, resources, and department documentation">
+                </div>
+            </div>
+
+            <!-- Case Study 4: Content Calendar -->
+            <div class="case-study">
+                <div class="case-study-header">
+                    <h3 class="case-study-title">LinkedIn Content Production System</h3>
+                    <span class="case-study-tag">ClickUp Content Management</span>
+                </div>
+                
+                <div class="case-study-content">
+                    <div class="case-study-details">
+                        <h4>The Challenge</h4>
+                        <p>Inconsistent content posting, missed deadlines, and no strategic content planning. The client needed a system to plan, create, approve, and track LinkedIn content performance across multiple weeks of scheduled posts.</p>
+                        
+                        <h4>The Solution</h4>
+                        <p>Designed a comprehensive content calendar system in ClickUp with:</p>
+                        <ul>
+                            <li>Week-by-week content organization (Week 1, 2, 3 visible)</li>
+                            <li>Strategic content pillars (Monday - Outcome Focused, Tuesday - Problem Focused, Thursday - Creative Live Event, Friday - Problem Focused, Wednesday - Idea Focused)</li>
+                            <li>Approval workflow tracking (JP Approval status for each post)</li>
+                            <li>Publication date scheduling and tracking</li>
+                            <li>Quality rating system (star ratings for content performance)</li>
+                            <li>Internal notes and value tracking for each piece</li>
+                            <li>Complete status tracking showing all posts as "COMPLETE" with "Posted" approval</li>
+                            <li>Linked documentation to Google Docs for easy editing</li>
+                        </ul>
+                        
+                        <h4>The Results</h4>
+                        <div class="results-grid">
+                            <div class="result-item">
+                                <div class="result-number">15+</div>
+                                <div class="result-label">Posts Scheduled</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">100%</div>
+                                <div class="result-label">On-Time Delivery</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">3 Weeks</div>
+                                <div class="result-label">Planned Ahead</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">Strategic</div>
+                                <div class="result-label">Content Mix</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-study-image">
+                    <img src="/mnt/user-data/uploads/Screenshot_2026-01-22_161615.png" alt="ClickUp Content Calendar showing weekly LinkedIn post planning with content pillars and approval tracking">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Automate Your Operations?</h2>
+            <p>Let's build a system that gives you time back and scales your business.</p>
+            <a href="https://www.upwork.com" class="cta-button-secondary" target="_blank">Hire Me on Upwork</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Aamna M. | GHL & ClickUp Systems Expert</p>
+        </div>
+    </footer>
+</body>
+</html>
